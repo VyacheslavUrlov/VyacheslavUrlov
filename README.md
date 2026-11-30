@@ -6,7 +6,7 @@
 
 **[Резюме и подробности](https://viacheslavurlov.ru/)** ·
 [Telegram](https://t.me/viacheslavurlov) · [hh.ru](https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30) ·
-[Upwork](https://www.upwork.com/freelancers/~01a1aeb410c7d9a1be)
+[Upwork](https://www.upwork.com/freelancers/~01a1eab410c7d9a1be)
 
 ## Что делаю
 
