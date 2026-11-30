@@ -1,0 +1,26 @@
+{
+  "year_total": 998,
+  "repos": 44,
+  "public": 6,
+  "private": 38,
+  "stars": 1,
+  "languages": {
+    "C#": 35122367,
+    "HTML": 25617017,
+    "Rich Text Format": 8227332,
+    "Python": 4298174,
+    "TypeScript": 3012234,
+    "JavaScript": 2118806,
+    "CSS": 1136657,
+    "HCL": 433122,
+    "Shell": 177229,
+    "PowerShell": 88605,
+    "Svelte": 55924,
+    "Mermaid": 51792,
+    "C++": 46182,
+    "Dockerfile": 10822,
+    "Java": 2876,
+    "Batchfile": 2054
+  },
+  "active_days": 164
+}
