@@ -1,0 +1,210 @@
+{
+ "dotnet": {
+  "label": ".NET / C#",
+  "repos": [
+   "ModuleAZS",
+   "Perspectiva2",
+   "Perspectiva2.0",
+   "TestGame",
+   "ToYouDo",
+   "Vectorno",
+   "Vectorno2",
+   "ask-template",
+   "azs",
+   "azs-dotnet-starter-kit",
+   "dotnet-starter-kit",
+   "fullcycle-blazor",
+   "viinaill-tgbot"
+  ],
+  "count": 13
+ },
+ "blazor": {
+  "label": "Blazor",
+  "repos": [
+   "ModuleAZS",
+   "Perspectiva2",
+   "Perspectiva2.0",
+   "ToYouDo",
+   "ask-template",
+   "azs",
+   "fullcycle-blazor"
+  ],
+  "count": 7
+ },
+ "svelte": {
+  "label": "Svelte",
+  "repos": [
+   "Vectorno2"
+  ],
+  "count": 1
+ },
+ "python": {
+  "label": "Python",
+  "repos": [
+   "Transcribator",
+   "Vectorno",
+   "Vectorno2",
+   "agri-reforms",
+   "creative-assets",
+   "job-search-system",
+   "ktoumeet",
+   "market-analytics",
+   "node-transfer",
+   "programmator",
+   "request-toolkit",
+   "server-audit",
+   "sitebyinn",
+   "usavpn-setup",
+   "video-blog-pipeline"
+  ],
+  "count": 15
+ },
+ "postgres": {
+  "label": "PostgreSQL",
+  "repos": [
+   "Perspectiva2",
+   "Perspectiva2.0",
+   "ask-template",
+   "dotnet-starter-kit"
+  ],
+  "count": 4
+ },
+ "docker": {
+  "label": "Docker",
+  "repos": [
+   "ModuleAZS",
+   "azs",
+   "azs-dotnet-starter-kit",
+   "dotnet-starter-kit",
+   "fullcycle-blazor"
+  ],
+  "count": 5
+ },
+ "ghactions": {
+  "label": "GitHub Actions",
+  "repos": [
+   "azs-dotnet-starter-kit",
+   "dotnet-starter-kit"
+  ],
+  "count": 2
+ },
+ "nginx": {
+  "label": "Nginx",
+  "repos": [
+   "Vectorno",
+   "Vectorno2",
+   "dotnet-starter-kit",
+   "server-audit",
+   "sitebyinn"
+  ],
+  "count": 5
+ },
+ "claude": {
+  "label": "Claude Code",
+  "repos": [
+   "Vectorno",
+   "Vectorno2",
+   "agri-reforms",
+   "azs-dotnet-starter-kit",
+   "creative-assets"
+  ],
+  "count": 5
+ },
+ "shell": {
+  "label": "Linux / Shell",
+  "repos": [
+   "Vectorno",
+   "creative-assets",
+   "dotnet-starter-kit",
+   "job-search-system",
+   "server-audit",
+   "sitebyinn",
+   "usavpn-setup"
+  ],
+  "count": 7
+ },
+ "ts": {
+  "label": "TypeScript",
+  "repos": [
+   "Vectorno2",
+   "azs-dotnet-starter-kit",
+   "dotnet-starter-kit",
+   "video-blog-pipeline"
+  ],
+  "count": 4
+ },
+ "js": {
+  "label": "JavaScript",
+  "repos": [
+   ".docs",
+   "ModuleAZS",
+   "Perspectiva2",
+   "Perspectiva2.0",
+   "ToYouDo",
+   "UP_AZS",
+   "UP_docs",
+   "Vectorno",
+   "Vectorno2",
+   "agri-reforms",
+   "azs",
+   "azs-dotnet-starter-kit",
+   "creative-assets",
+   "demos",
+   "dotnet-starter-kit",
+   "ip-search-index",
+   "job-search-system",
+   "ktoumeet",
+   "market-analytics",
+   "node-transfer",
+   "sitebyinn",
+   "video-blog-pipeline"
+  ],
+  "count": 22
+ },
+ "web": {
+  "label": "HTML / CSS",
+  "repos": [
+   ".docs",
+   "ModuleAZS",
+   "Perspectiva2",
+   "Perspectiva2.0",
+   "ToYouDo",
+   "UP_AZS",
+   "UP_docs",
+   "Vectorno",
+   "Vectorno2",
+   "agri-reforms",
+   "azs",
+   "azs-dotnet-starter-kit",
+   "creative-assets",
+   "demos",
+   "dotnet-starter-kit",
+   "fullcycle-blazor",
+   "ip-search-index",
+   "job-search-system",
+   "ktoumeet",
+   "market-analytics",
+   "node-transfer",
+   "particles",
+   "server-audit",
+   "sitebyinn",
+   "video-blog-pipeline"
+  ],
+  "count": 25
+ },
+ "terraform": {
+  "label": "Terraform / HCL",
+  "repos": [
+   "azs-dotnet-starter-kit",
+   "dotnet-starter-kit"
+  ],
+  "count": 2
+ },
+ "unity": {
+  "label": "Unity",
+  "repos": [
+   "TestGame"
+  ],
+  "count": 1
+ }
+}

@@ -1,14 +1,19 @@
 {
-  "year_total": 999,
-  "repos": 44,
-  "public": 6,
-  "private": 38,
-  "stars": 1,
+  "year_total": 1000,
+  "repos": 42,
+  "shared_repos": [
+    "TaskBook",
+    "edo-foms"
+  ],
+  "public": 5,
+  "private": 37,
+  "stars": 0,
   "languages": {
+    "Markdown": 122918275,
     "C#": 35122367,
-    "HTML": 25617017,
+    "HTML": 25519618,
     "Rich Text Format": 8227332,
-    "Python": 4298174,
+    "Python": 4308279,
     "TypeScript": 3012234,
     "JavaScript": 2118806,
     "CSS": 1136657,
@@ -17,10 +22,148 @@
     "PowerShell": 88605,
     "Svelte": 55924,
     "Mermaid": 51792,
-    "C++": 46182,
     "Dockerfile": 10822,
     "Java": 2876,
     "Batchfile": 2054
   },
-  "active_days": 164
+  "active_days": 164,
+  "md_bytes": 122918275,
+  "md_files": 7070,
+  "md_repos": {
+    ".docs": {
+      "files": 389,
+      "bytes": 5933902
+    },
+    "agri-reforms": {
+      "files": 165,
+      "bytes": 14040080
+    },
+    "ask-template": {
+      "files": 2,
+      "bytes": 4379
+    },
+    "azs": {
+      "files": 72,
+      "bytes": 1010960
+    },
+    "azs-dotnet-starter-kit": {
+      "files": 28,
+      "bytes": 103554
+    },
+    "creative-assets": {
+      "files": 55,
+      "bytes": 1064696
+    },
+    "dotnet-starter-kit": {
+      "files": 66,
+      "bytes": 504918
+    },
+    "ip-search-index": {
+      "files": 327,
+      "bytes": 13061950
+    },
+    "job-search-system": {
+      "files": 95,
+      "bytes": 5599749
+    },
+    "ktoumeet": {
+      "files": 261,
+      "bytes": 29642167
+    },
+    "market-analytics": {
+      "files": 145,
+      "bytes": 14016832
+    },
+    "ModuleAZS": {
+      "files": 60,
+      "bytes": 625771
+    },
+    "ninebot-integration": {
+      "files": 4,
+      "bytes": 48577
+    },
+    "node-transfer": {
+      "files": 8,
+      "bytes": 39963
+    },
+    "Perspectiva2": {
+      "files": 345,
+      "bytes": 5001729
+    },
+    "Perspectiva2.0": {
+      "files": 345,
+      "bytes": 5001729
+    },
+    "request-toolkit": {
+      "files": 5,
+      "bytes": 167351
+    },
+    "server-audit": {
+      "files": 1,
+      "bytes": 9900
+    },
+    "sitebyinn": {
+      "files": 133,
+      "bytes": 5698534
+    },
+    "ToYouDo": {
+      "files": 6,
+      "bytes": 28968
+    },
+    "Transcribator": {
+      "files": 1,
+      "bytes": 363
+    },
+    "UP_AZS": {
+      "files": 38,
+      "bytes": 3935650
+    },
+    "UP_docs": {
+      "files": 2,
+      "bytes": 6
+    },
+    "usavpn-setup": {
+      "files": 3,
+      "bytes": 93066
+    },
+    "Vectorno": {
+      "files": 61,
+      "bytes": 362286
+    },
+    "Vectorno2": {
+      "files": 28,
+      "bytes": 419274
+    },
+    "video-blog-pipeline": {
+      "files": 4338,
+      "bytes": 16184978
+    },
+    "video-blog-scripts": {
+      "files": 85,
+      "bytes": 312207
+    },
+    "VyacheslavUrlov": {
+      "files": 1,
+      "bytes": 4727
+    },
+    "_UP_AZS": {
+      "files": 1,
+      "bytes": 9
+    }
+  },
+  "months": {
+    "2025-11": 2,
+    "2025-12": 39,
+    "2026-01": 25,
+    "2026-02": 79,
+    "2026-03": 45,
+    "2026-04": 18,
+    "2026-05": 86,
+    "2026-06": 191,
+    "2026-07": 66,
+    "2026-08": 35,
+    "2026-09": 267,
+    "2026-10": 55,
+    "2026-11": 92
+  }
 }

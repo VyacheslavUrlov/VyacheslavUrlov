@@ -1,0 +1,15 @@
+# служебные файлы генератора виджетов
+assets/_cache.json
+
+# неиспользуемые заготовки (лежат в рабочей копии, в репозиторий не попадают)
+assets/activity.svg
+assets/allwork.jpg
+assets/azs.jpg
+assets/blog.jpg
+assets/cover.jpg
+assets/heatmap.svg
+assets/languages.svg
+assets/portrait.webp
+assets/stats.svg
+assets/streak.svg
+assets/vectorno.png
