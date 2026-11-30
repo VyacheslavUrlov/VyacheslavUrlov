@@ -102,9 +102,11 @@
 <td align="center"><img src="assets/logos/aspnet.svg" width="34" alt="ASP.NET"><br>ASP.NET</td>
 <td align="center"><img src="assets/logos/maui.svg" width="34" alt="MAUI"><br>MAUI</td>
 <td align="center"><img src="assets/logos/mediatr.svg" width="34" alt="MediatR"><br>MediatR</td>
+</tr>
+<tr>
 <td align="center"><img src="assets/logos/mudblazor.svg" width="34" alt="MudBlazor"><br>MudBlazor</td>
 <td align="center"><img src="assets/logos/mssql.svg" width="34" alt="SSMS"><br>SSMS</td>
-<td align="center"><img src="assets/logos/pgadmin.svg" width="34" alt="pgAdmin"><br>pgAdmin</td>
+<td align="center"><img src="assets/logos/pgadmin2.svg" width="34" alt="pgAdmin"><br>pgAdmin</td>
 <td align="center"><img src="assets/logos/obs.svg" width="34" alt="OBS"><br>OBS</td>
 <td align="center"><img src="assets/logos/3xui.svg" width="34" alt="3X-UI"><br>3X-UI</td>
 <td align="center"><img src="assets/logos/sumatrapdf.svg" width="34" alt="SumatraPDF"><br>SumatraPDF</td>
