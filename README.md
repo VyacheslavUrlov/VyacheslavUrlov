@@ -26,32 +26,52 @@
 
 ## Технологии
 
+**Стек**
+
 <p align="center">
-  <img src="https://cdn.simpleicons.org/css/55CACA?viewbox=auto&size=40" height="40" alt="HTML / CSS"> <img src="https://cdn.simpleicons.org/javascript/55CACA?viewbox=auto&size=40" height="40" alt="JavaScript"> <img src="https://cdn.simpleicons.org/python/55CACA?viewbox=auto&size=40" height="40" alt="Python"> <img src="https://cdn.simpleicons.org/dotnet/55CACA?viewbox=auto&size=40" height="40" alt=".NET / C#"> <img src="https://cdn.simpleicons.org/markdown/55CACA?viewbox=auto&size=40" height="40" alt="Markdown"> <img src="https://cdn.simpleicons.org/blazor/55CACA?viewbox=auto&size=40" height="40" alt="Blazor"> <img src="https://cdn.simpleicons.org/linux/55CACA?viewbox=auto&size=40" height="40" alt="Linux"> <img src="https://cdn.simpleicons.org/claude/55CACA?viewbox=auto&size=40" height="40" alt="Claude Code"> <img src="https://cdn.simpleicons.org/docker/55CACA?viewbox=auto&size=40" height="40" alt="Docker"> <img src="https://cdn.simpleicons.org/nginx/55CACA?viewbox=auto&size=40" height="40" alt="Nginx"> <img src="https://cdn.simpleicons.org/postgresql/55CACA?viewbox=auto&size=40" height="40" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/typescript/55CACA?viewbox=auto&size=40" height="40" alt="TypeScript"> <img src="https://cdn.simpleicons.org/githubactions/55CACA?viewbox=auto&size=40" height="40" alt="GitHub Actions"> <img src="https://cdn.simpleicons.org/terraform/55CACA?viewbox=auto&size=40" height="40" alt="Terraform"> <img src="https://cdn.simpleicons.org/svelte/55CACA?viewbox=auto&size=40" height="40" alt="Svelte"> <img src="https://cdn.simpleicons.org/unity/55CACA?viewbox=auto&size=40" height="40" alt="Unity">
+  <img src="https://cdn.simpleicons.org/dotnet/512BD4?viewbox=auto&size=40" height="40" alt=".NET / C#"> <img src="https://cdn.simpleicons.org/blazor/512BD4?viewbox=auto&size=40" height="40" alt="Blazor"> <img src="https://cdn.simpleicons.org/python/3776AB?viewbox=auto&size=40" height="40" alt="Python"> <img src="https://cdn.simpleicons.org/typescript/3178C6?viewbox=auto&size=40" height="40" alt="TypeScript"> <img src="https://cdn.simpleicons.org/javascript/F7DF1E?viewbox=auto&size=40" height="40" alt="JavaScript"> <img src="https://cdn.simpleicons.org/css/1572B6?viewbox=auto&size=40" height="40" alt="HTML / CSS"> <img src="https://cdn.simpleicons.org/svelte/FF3E00?viewbox=auto&size=40" height="40" alt="Svelte"> <img src="https://cdn.simpleicons.org/markdown/FFFFFF?viewbox=auto&size=40" height="40" alt="Markdown">
 </p>
 
-| Технология | Репозиториев | Доля |
-|---|---|---|
-| Markdown | 30 | 71% |
-| HTML / CSS | 25 | 60% |
-| JavaScript | 22 | 52% |
-| Python | 15 | 36% |
-| .NET / C# | 13 | 31% |
-| Blazor | 7 | 17% |
-| Linux | 7 | 17% |
-| Claude Code | 5 | 12% |
-| Docker | 5 | 12% |
-| Nginx | 5 | 12% |
-| PostgreSQL | 4 | 10% |
-| TypeScript | 4 | 10% |
-| GitHub Actions | 2 | 5% |
-| Terraform | 2 | 5% |
-| Svelte | 1 | 2% |
-| Unity | 1 | 2% |
+**Данные и инфраструктура**
 
-> Считается по всем репозиториям аккаунта, включая закрытые: коммерческий код остаётся
-> закрытым, но технологический профиль виден целиком. Markdown — объём документации
-> в `.md`: 117 МБ в 7 070 файлах.
+<p align="center">
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1?viewbox=auto&size=40" height="40" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/docker/2496ED?viewbox=auto&size=40" height="40" alt="Docker"> <img src="https://cdn.simpleicons.org/nginx/009639?viewbox=auto&size=40" height="40" alt="Nginx"> <img src="https://cdn.simpleicons.org/terraform/844FBA?viewbox=auto&size=40" height="40" alt="Terraform"> <img src="https://cdn.simpleicons.org/githubactions/2088FF?viewbox=auto&size=40" height="40" alt="GitHub Actions">
+</p>
+
+**Платформы и инструменты**
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/linux/FCC624?viewbox=auto&size=40" height="40" alt="Linux"> <img src="https://cdn.simpleicons.org/unity/FFFFFF?viewbox=auto&size=40" height="40" alt="Unity"> <img src="https://cdn.simpleicons.org/claude/D97757?viewbox=auto&size=40" height="40" alt="Claude Code">
+</p>
+
+<details>
+<summary>Технологии текстом — сколько репозиториев</summary>
+
+```
+Стек
+  .NET / C#      — 13 репозиториев
+  Blazor         — 7
+  Python         — 15
+  TypeScript     — 4
+  JavaScript     — 22
+  HTML / CSS     — 25
+  Svelte         — 1
+  Markdown       — 30
+
+Данные и инфраструктура
+  PostgreSQL     — 4
+  Docker         — 5
+  Nginx          — 5
+  Terraform      — 2
+  GitHub Actions — 2
+
+Платформы и инструменты
+  Linux          — 7
+  Unity          — 1
+  Claude Code    — 5
+```
+
+</details>
 
 ## Что открыто
 
@@ -82,15 +102,7 @@ Markdown: 117 МБ в 7 070 файлах, 30 репозиториев
 
 ## Контакты
 
-| | |
-|---|---|
-| **Telegram** | [@viacheslavurlov](https://t.me/viacheslavurlov) |
-| **MAX** | [профиль](https://max.ru/u/f9LHodD0cOK8_-7jk8IVMn1aIzgEQKCwX6XUcly4R22rqIkVDsJItY_WhUY) |
-| **Email** | viacheslavurlov@gmail.com |
-| **Сайт-портфолио** | [viacheslavurlov.ru](https://viacheslavurlov.ru/) |
-| **hh.ru** | [резюме](https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30) |
-| **Upwork** | [личный профиль](https://www.upwork.com/freelancers/~01a1eab410c7d9a1be) |
-| **LinkedIn** | [vyacheslav-urlov](https://www.linkedin.com/in/vyacheslav-urlov-b3ab01429) |
+[Telegram](https://t.me/viacheslavurlov) · [MAX](https://max.ru/u/f9LHodD0cOK8_-7jk8IVMn1aIzgEQKCwX6XUcly4R22rqIkVDsJItY_WhUY) · [Email](mailto:viacheslavurlov@gmail.com) · [Сайт](https://viacheslavurlov.ru/) · [hh.ru](https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30) · [Upwork](https://www.upwork.com/freelancers/~01a1eab410c7d9a1be) · [LinkedIn](https://www.linkedin.com/in/viacheslavurlov)
 
 ---
 
