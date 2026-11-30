@@ -1,5 +1,5 @@
 {
-  "year_total": 1061,
+  "year_total": 971,
   "repos": 42,
   "shared_repos": [
     "TaskBook",
@@ -9,14 +9,14 @@
   "private": 37,
   "stars": 0,
   "languages": {
-    "Markdown": 122921438,
+    "Markdown": 118434885,
     "C#": 35122367,
-    "HTML": 25519618,
+    "HTML": 17220997,
     "Rich Text Format": 8227332,
     "Python": 4308279,
     "TypeScript": 3012234,
-    "JavaScript": 2118806,
-    "CSS": 1136657,
+    "JavaScript": 1175358,
+    "CSS": 827813,
     "HCL": 433122,
     "Shell": 177229,
     "PowerShell": 88605,
@@ -26,9 +26,9 @@
     "Java": 2876,
     "Batchfile": 2054
   },
-  "active_days": 164,
-  "md_bytes": 122921438,
-  "md_files": 7070,
+  "active_days": 173,
+  "md_bytes": 118434885,
+  "md_files": 6825,
   "md_repos": {
     ".docs": {
       "files": 389,
@@ -50,6 +50,10 @@
       "files": 28,
       "bytes": 103554
     },
+    "call-archive": {
+      "files": 82,
+      "bytes": 8573465
+    },
     "creative-assets": {
       "files": 55,
       "bytes": 1064696
@@ -57,10 +61,6 @@
     "dotnet-starter-kit": {
       "files": 66,
       "bytes": 504918
-    },
-    "ip-search-index": {
-      "files": 327,
-      "bytes": 13061950
     },
     "job-search-system": {
       "files": 95,
@@ -144,7 +144,7 @@
     },
     "VyacheslavUrlov": {
       "files": 1,
-      "bytes": 7890
+      "bytes": 9822
     },
     "_UP_AZS": {
       "files": 1,
@@ -154,16 +154,16 @@
   "months": {
     "2025-11": 2,
     "2025-12": 39,
-    "2026-01": 25,
-    "2026-02": 85,
-    "2026-03": 46,
-    "2026-04": 19,
-    "2026-05": 99,
-    "2026-06": 197,
+    "2026-01": 41,
+    "2026-02": 88,
+    "2026-03": 66,
+    "2026-04": 25,
+    "2026-05": 60,
+    "2026-06": 179,
     "2026-07": 66,
     "2026-08": 35,
-    "2026-09": 296,
+    "2026-09": 209,
     "2026-10": 55,
-    "2026-11": 97
+    "2026-11": 106
   }
 }
