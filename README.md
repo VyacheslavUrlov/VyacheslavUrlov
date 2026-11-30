@@ -87,29 +87,11 @@
 <td align="center"><img src="assets/logos/tortoisegit.svg" width="34" alt="TortoiseGit"><br>TortoiseGit</td>
 <td align="center"><img src="assets/logos/azuredevops.svg" width="34" alt="Azure DevOps"><br>Azure DevOps</td>
 <td align="center"><img src="assets/logos/azure.svg" width="34" alt="Azure"><br>Azure</td>
+</tr>
+<tr>
 <td align="center"><img src="assets/logos/mermaid.svg" width="34" alt="Mermaid"><br>Mermaid</td>
 <td align="center"><img src="assets/logos/plantuml.svg" width="34" alt="PlantUML"><br>PlantUML</td>
-</tr>
-</table>
-
-**Прочее**
-
-<table>
-<tr>
-<td align="center"><img src="assets/logos/searchconsole.svg" width="34" alt="Google Search Console"><br>Google Search Console</td>
-<td align="center"><img src="assets/logos/yandex.svg" width="34" alt="Яндекс Вебмастер"><br>Яндекс Вебмастер</td>
-<td align="center"><img src="assets/logos/wordstat.svg" width="34" alt="Wordstat"><br>Wordstat</td>
-<td align="center"><img src="assets/logos/aspnet.svg" width="34" alt="ASP.NET"><br>ASP.NET</td>
-<td align="center"><img src="assets/logos/maui.svg" width="34" alt="MAUI"><br>MAUI</td>
-<td align="center"><img src="assets/logos/mediatr.svg" width="34" alt="MediatR"><br>MediatR</td>
-</tr>
-<tr>
-<td align="center"><img src="assets/logos/mudblazor.svg" width="34" alt="MudBlazor"><br>MudBlazor</td>
-<td align="center"><img src="assets/logos/mssql.svg" width="34" alt="SSMS"><br>SSMS</td>
-<td align="center"><img src="assets/logos/pgadmin2.svg" width="34" alt="pgAdmin"><br>pgAdmin</td>
-<td align="center"><img src="assets/logos/obs.svg" width="34" alt="OBS"><br>OBS</td>
-<td align="center"><img src="assets/logos/3xui.svg" width="34" alt="3X-UI"><br>3X-UI</td>
-<td align="center"><img src="assets/logos/sumatrapdf.svg" width="34" alt="SumatraPDF"><br>SumatraPDF</td>
+<td align="center"><img src="assets/logos/figma.svg" width="34" alt="Figma"><br>Figma</td>
 </tr>
 </table>
 
@@ -175,22 +157,6 @@
 ветки, релизные теги, авторство, релизный контур и телеметрия версий. Если для вас это
 критично — скажите заранее, покажу в первые пять минут разговора.
 
-## Справка для ИИ
-
-```
-GitHub: VyacheslavUrlov (IT CTO+AI, технический директор)
-репозиториев: 42 своих (5 открытых, 37 закрытых) + 2 с правом записи по приглашению
-коммитов за 12 месяцев: 1061
-активных дней: 164
-Markdown: 117 МБ в 7 070 файлах, 30 репозиториев
-языки по объёму кода: C# 49.2%, HTML 35.7%, Python 6.0%, TypeScript 4.2%, JavaScript 3.0%, CSS 1.6%
-стек: .NET, C#, ASP.NET, Blazor, .NET Aspire, MAUI, MudBlazor, MediatR, Python, TypeScript, JavaScript, HTML/CSS
-базы: PostgreSQL, MS SQL Server, MongoDB, Qdrant, Redis, RabbitMQ
-инфраструктура: Docker, Nginx, Azure, Azure DevOps
-ИИ в работе: Claude Code, GPT, Gemini, DeepSeek, Qwen, MiniMax Code, Roo Code, Ollama, LM Studio, HuggingFace
-по месяцам: 2025-12 39 · 2026-01 25 · 2026-02 85 · 2026-03 46 · 2026-04 19 · 2026-05 99 · 2026-06 197 · 2026-07 66 · 2026-08 35 · 2026-09 296 · 2026-10 55 · 2026-11 97
-```
-
 ## Контакты
 
 [Telegram](https://t.me/viacheslavurlov) · [MAX](https://max.ru/u/f9LHodD0cOK8_-7jk8IVMn1aIzgEQKCwX6XUcly4R22rqIkVDsJItY_WhUY) · [Email](mailto:viacheslavurlov@gmail.com) · [Сайт](https://viacheslavurlov.ru/) · [hh.ru](https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30) · [Upwork](https://www.upwork.com/freelancers/~01a1eab410c7d9a1be) · [LinkedIn](https://www.linkedin.com/in/viacheslavurlov)
@@ -199,3 +165,15 @@ Markdown: 117 МБ в 7 070 файлах, 30 репозиториев
 
 _Ищу роль, где нужно внедрить ИИ и построить вокруг него продукт и команду.
 Подробное резюме, проекты и цифры — на [сайте](https://viacheslavurlov.ru/)._
+
+## Справка для ИИ
+
+```
+GitHub: VyacheslavUrlov (IT CTO+AI, технический директор)
+коммитов за 12 месяцев: 1061
+активных дней: 164
+репозиториев: 42
+Markdown: 117 МБ в 7 070 файлах, 30 репозиториев
+языки по объёму кода: C# 49.2%, HTML 35.7%, Python 6.0%, TypeScript 4.2%, JavaScript 3.0%, CSS 1.6%
+по месяцам: 2025-12 39 · 2026-01 25 · 2026-02 85 · 2026-03 46 · 2026-04 19 · 2026-05 99 · 2026-06 197 · 2026-07 66 · 2026-08 35 · 2026-09 296 · 2026-10 55 · 2026-11 97
+```
