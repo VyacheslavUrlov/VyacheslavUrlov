@@ -49,7 +49,7 @@
 <td align="center"><img src="assets/logos/postgresql.svg" width="34" alt="PostgreSQL"><br>PostgreSQL</td>
 <td align="center"><img src="assets/logos/mssql.svg" width="34" alt="MS SQL Server"><br>MS SQL Server</td>
 <td align="center"><img src="assets/logos/mongodb.svg" width="34" alt="MongoDB"><br>MongoDB</td>
-<td align="center"><img src="assets/logos/redis.svg" width="34" alt="Redis"><br>Redis</td>
+<td align="center"><img src="assets/logos/redis-logo.svg" width="34" alt="Redis"><br>Redis</td>
 <td align="center"><img src="assets/logos/rabbitmq-mq.svg" width="34" alt="RabbitMQ"><br>RabbitMQ</td>
 <td align="center"><img src="assets/logos/qdrant.svg" width="34" alt="Qdrant"><br>Qdrant</td>
 <td align="center"><img src="assets/logos/docker.svg" width="34" alt="Docker"><br>Docker</td>
@@ -92,16 +92,24 @@
 </tr>
 </table>
 
-**Аналитика и продвижение**
+**Прочее**
 
 <table>
 <tr>
 <td align="center"><img src="assets/logos/searchconsole.svg" width="34" alt="Google Search Console"><br>Google Search Console</td>
 <td align="center"><img src="assets/logos/yandex.svg" width="34" alt="Яндекс Вебмастер"><br>Яндекс Вебмастер</td>
+<td align="center"><img src="assets/logos/wordstat.svg" width="34" alt="Wordstat"><br>Wordstat</td>
+<td align="center"><img src="assets/logos/aspnet.svg" width="34" alt="ASP.NET"><br>ASP.NET</td>
+<td align="center"><img src="assets/logos/maui.svg" width="34" alt="MAUI"><br>MAUI</td>
+<td align="center"><img src="assets/logos/mediatr.svg" width="34" alt="MediatR"><br>MediatR</td>
+<td align="center"><img src="assets/logos/mudblazor.svg" width="34" alt="MudBlazor"><br>MudBlazor</td>
+<td align="center"><img src="assets/logos/mssql.svg" width="34" alt="SSMS"><br>SSMS</td>
+<td align="center"><img src="assets/logos/pgadmin.svg" width="34" alt="pgAdmin"><br>pgAdmin</td>
+<td align="center"><img src="assets/logos/obs.svg" width="34" alt="OBS"><br>OBS</td>
+<td align="center"><img src="assets/logos/3xui.svg" width="34" alt="3X-UI"><br>3X-UI</td>
+<td align="center"><img src="assets/logos/sumatrapdf.svg" width="34" alt="SumatraPDF"><br>SumatraPDF</td>
 </tr>
 </table>
-
-Также: ASP.NET · MAUI · MediatR · OBS · pgAdmin · SSMS · MudBlazor · 3X-UI · Wordstat · SumatraPDF
 
 <details>
 <summary>Технологии текстом — доля репозиториев</summary>
