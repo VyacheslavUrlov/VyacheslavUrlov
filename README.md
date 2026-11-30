@@ -38,7 +38,6 @@
 <td align="center"><img src="assets/logos/typescript.svg" width="34" alt="TypeScript"><br>TypeScript</td>
 <td align="center"><img src="assets/logos/javascript.svg" width="34" alt="JavaScript"><br>JavaScript</td>
 <td align="center"><img src="assets/logos/css.svg" width="34" alt="CSS"><br>HTML / CSS</td>
-<td align="center"><img src="assets/logos/markdown.svg" width="34" alt="Markdown"><br>Markdown</td>
 </tr>
 </table>
 
@@ -66,7 +65,7 @@
 <td align="center"><img src="assets/logos/gemini.svg" width="34" alt="Gemini"><br>Gemini</td>
 <td align="center"><img src="assets/logos/deepseek.svg" width="34" alt="DeepSeek"><br>DeepSeek</td>
 <td align="center"><img src="assets/logos/qwen.svg" width="34" alt="Qwen"><br>Qwen</td>
-<td align="center"><img src="assets/logos/minimax.svg" width="34" alt="MiniMax Code"><br>MiniMax Code</td>
+<td align="center"><img src="assets/logos/minimax-code.png" width="34" alt="MiniMax Code"><br>MiniMax Code</td>
 <td align="center"><img src="assets/roocode.svg" width="34" alt="Roo Code"><br>Roo Code</td>
 <td align="center"><img src="assets/logos/ollama.svg" width="34" alt="Ollama"><br>Ollama</td>
 <td align="center"><img src="assets/logos/lmstudio.svg" width="34" alt="LM Studio"><br>LM Studio</td>
@@ -82,7 +81,6 @@
 <td align="center"><img src="assets/logos/visualstudio.svg" width="34" alt="Visual Studio"><br>Visual Studio</td>
 <td align="center"><img src="assets/logos/materialdesign.svg" width="34" alt="Material Design"><br>Material Design</td>
 <td align="center"><img src="assets/logos/notepadplusplus.svg" width="34" alt="Notepad++"><br>Notepad++</td>
-<td align="center"><img src="assets/logos/obsidian.svg" width="34" alt="Obsidian"><br>Obsidian</td>
 <td align="center"><img src="assets/logos/dbeaver.svg" width="34" alt="DBeaver"><br>DBeaver</td>
 <td align="center"><img src="assets/logos/tortoisegit.svg" width="34" alt="TortoiseGit"><br>TortoiseGit</td>
 <td align="center"><img src="assets/logos/azuredevops.svg" width="34" alt="Azure DevOps"><br>Azure DevOps</td>
@@ -92,6 +90,8 @@
 <td align="center"><img src="assets/logos/mermaid.svg" width="34" alt="Mermaid"><br>Mermaid</td>
 <td align="center"><img src="assets/logos/plantuml.svg" width="34" alt="PlantUML"><br>PlantUML</td>
 <td align="center"><img src="assets/logos/figma.svg" width="34" alt="Figma"><br>Figma</td>
+<td align="center"><img src="assets/logos/markdown.svg" width="34" alt="Markdown"><br>Markdown</td>
+<td align="center"><img src="assets/logos/obsidian.svg" width="34" alt="Obsidian"><br>Obsidian</td>
 </tr>
 </table>
 
@@ -100,7 +100,6 @@
 
 ```
 Стек
-  Markdown       — 71%
   HTML / CSS     — 60%
   JavaScript     — 52%
   Python         — 36%
@@ -136,6 +135,7 @@
   Roo Code       — 2%
 
 Диаграммы и документация
+  Markdown       — 71%
   Mermaid        — 33%
   PlantUML       — 19%
 ```
