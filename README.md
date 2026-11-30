@@ -4,8 +4,8 @@
 Строю IT-продукты | Внедряю ИИ | Отвечаю за результат</p>
 
 <p align="center">
-  <a href="https://t.me/viacheslavurlov">Написать в Telegram</a> ·
-  <a href="https://viacheslavurlov.ru/">Портфолио</a> ·
+  <a href="https://t.me/viacheslavurlov">Написать в Telegram</a> |
+  <a href="https://viacheslavurlov.ru/">Портфолио</a> |
   <a href="https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30">Резюме на hh.ru</a>
 </p>
 
@@ -28,47 +28,77 @@
 
 **Стек**
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/dotnet/512BD4?viewbox=auto&size=40" height="40" alt=".NET / C#"> <img src="https://cdn.simpleicons.org/blazor/512BD4?viewbox=auto&size=40" height="40" alt="Blazor"> <img src="https://cdn.simpleicons.org/python/3776AB?viewbox=auto&size=40" height="40" alt="Python"> <img src="https://cdn.simpleicons.org/typescript/3178C6?viewbox=auto&size=40" height="40" alt="TypeScript"> <img src="https://cdn.simpleicons.org/javascript/F7DF1E?viewbox=auto&size=40" height="40" alt="JavaScript"> <img src="https://cdn.simpleicons.org/css/1572B6?viewbox=auto&size=40" height="40" alt="HTML / CSS"> <img src="https://cdn.simpleicons.org/svelte/FF3E00?viewbox=auto&size=40" height="40" alt="Svelte"> <img src="https://cdn.simpleicons.org/markdown/FFFFFF?viewbox=auto&size=40" height="40" alt="Markdown">
-</p>
+<table>
+<tr>
+<td align="center"><img src="assets/logos/dotnet.svg" width="34" alt=".NET"><br>.NET / C#</td>
+<td align="center"><img src="assets/logos/blazor.svg" width="34" alt="Blazor"><br>Blazor</td>
+<td align="center"><img src="assets/logos/aspire.svg" width="34" alt=".NET Aspire"><br>.NET Aspire</td>
+<td align="center"><img src="assets/logos/python.svg" width="34" alt="Python"><br>Python</td>
+<td align="center"><img src="assets/logos/typescript.svg" width="34" alt="TypeScript"><br>TypeScript</td>
+<td align="center"><img src="assets/logos/javascript.svg" width="34" alt="JavaScript"><br>JavaScript</td>
+<td align="center"><img src="assets/logos/css.svg" width="34" alt="CSS"><br>HTML / CSS</td>
+<td align="center"><img src="assets/logos/markdown.svg" width="34" alt="Markdown"><br>Markdown</td>
+</tr>
+</table>
 
 **Данные и инфраструктура**
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1?viewbox=auto&size=40" height="40" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/docker/2496ED?viewbox=auto&size=40" height="40" alt="Docker"> <img src="https://cdn.simpleicons.org/nginx/009639?viewbox=auto&size=40" height="40" alt="Nginx"> <img src="https://cdn.simpleicons.org/terraform/844FBA?viewbox=auto&size=40" height="40" alt="Terraform"> <img src="https://cdn.simpleicons.org/githubactions/2088FF?viewbox=auto&size=40" height="40" alt="GitHub Actions">
-</p>
+<table>
+<tr>
+<td align="center"><img src="assets/logos/postgresql.svg" width="34" alt="PostgreSQL"><br>PostgreSQL</td>
+<td align="center"><img src="assets/logos/qdrant.svg" width="34" alt="Qdrant"><br>Qdrant</td>
+<td align="center"><img src="assets/logos/docker.svg" width="34" alt="Docker"><br>Docker</td>
+<td align="center"><img src="assets/logos/nginx.svg" width="34" alt="Nginx"><br>Nginx</td>
+<td align="center"><img src="assets/logos/linux.svg" width="34" alt="Linux"><br>Linux</td>
+</tr>
+</table>
 
-**Платформы и инструменты**
+**ИИ и ассистенты**
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/linux/FCC624?viewbox=auto&size=40" height="40" alt="Linux"> <img src="https://cdn.simpleicons.org/unity/FFFFFF?viewbox=auto&size=40" height="40" alt="Unity"> <img src="https://cdn.simpleicons.org/claude/D97757?viewbox=auto&size=40" height="40" alt="Claude Code">
-</p>
+<table>
+<tr>
+<td align="center"><img src="assets/logos/claude.svg" width="34" alt="Claude Code"><br>Claude Code</td>
+<td align="center"><img src="assets/openai.svg" width="34" alt="GPT"><br>GPT</td>
+<td align="center"><img src="assets/logos/gemini.svg" width="34" alt="Gemini"><br>Gemini</td>
+<td align="center"><img src="assets/logos/deepseek.svg" width="34" alt="DeepSeek"><br>DeepSeek</td>
+<td align="center"><img src="assets/logos/qwen.svg" width="34" alt="Qwen"><br>Qwen</td>
+<td align="center"><img src="assets/logos/minimax.svg" width="34" alt="MiniMax"><br>MiniMax</td>
+<td align="center"><img src="assets/roocode.svg" width="34" alt="Roo Code"><br>Roo Code</td>
+<td align="center"><img src="assets/logos/ollama.svg" width="34" alt="Ollama"><br>Ollama</td>
+<td align="center"><img src="assets/logos/lmstudio.svg" width="34" alt="LM Studio"><br>LM Studio</td>
+</tr>
+</table>
 
 <details>
-<summary>Технологии текстом — сколько репозиториев</summary>
+<summary>Технологии текстом — доля репозиториев</summary>
 
 ```
 Стек
-  .NET / C#      — 13 репозиториев
-  Blazor         — 7
-  Python         — 15
-  TypeScript     — 4
-  JavaScript     — 22
-  HTML / CSS     — 25
-  Svelte         — 1
-  Markdown       — 30
+  Markdown       — 71%
+  HTML / CSS     — 60%
+  JavaScript     — 52%
+  Python         — 36%
+  .NET / C#      — 31%
+  .NET Aspire    — 24%
+  Blazor         — 17%
+  TypeScript     — 10%
 
 Данные и инфраструктура
-  PostgreSQL     — 4
-  Docker         — 5
-  Nginx          — 5
-  Terraform      — 2
-  GitHub Actions — 2
+  PostgreSQL     — 38%
+  Nginx          — 29%
+  Linux          — 19%
+  Qdrant         — 17%
+  Docker         — 5%
 
-Платформы и инструменты
-  Linux          — 7
-  Unity          — 1
-  Claude Code    — 5
+ИИ и ассистенты
+  Claude Code    — 29%
+  Qwen           — 26%
+  GPT            — 21%
+  Gemini         — 17%
+  LM Studio      — 12%
+  Ollama         — 10%
+  DeepSeek       — 7%
+  Roo Code       — 7%
 ```
 
 </details>
