@@ -112,20 +112,25 @@
   HTML / CSS     — 60%
   JavaScript     — 52%
   Python         — 36%
+  ASP.NET        — 33%
   .NET / C#      — 31%
-  TypeScript     — 10%
   Blazor         — 17%
   .NET Aspire    — 17%
   MudBlazor      — 17%
+  MediatR        — 12%
+  TypeScript     — 10%
+  MAUI           — 7%
 
 Данные и инфраструктура
   PostgreSQL     — 33%
+  Redis          — 26%
   MS SQL Server  — 24%
   Nginx          — 21%
   Linux          — 21%
   Docker         — 19%
-  MongoDB        — 5%
+  RabbitMQ       — 10%
   Qdrant         — 7%
+  MongoDB        — 5%
 
 ИИ и ассистенты
   Claude Code    — 26%
