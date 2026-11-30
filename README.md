@@ -30,7 +30,8 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/logos/dotnet.svg" width="34" alt=".NET"><br>.NET / C#</td>
+<td align="center"><img src="assets/logos/dotnet.svg" width="34" alt=".NET"><br>.NET</td>
+<td align="center"><img src="assets/logos/csharp.svg" width="34" alt="C#"><br>C#</td>
 <td align="center"><img src="assets/logos/blazor.svg" width="34" alt="Blazor"><br>Blazor</td>
 <td align="center"><img src="assets/logos/aspire.svg" width="34" alt=".NET Aspire"><br>.NET Aspire</td>
 <td align="center"><img src="assets/logos/python.svg" width="34" alt="Python"><br>Python</td>
@@ -47,10 +48,12 @@
 <tr>
 <td align="center"><img src="assets/logos/postgresql.svg" width="34" alt="PostgreSQL"><br>PostgreSQL</td>
 <td align="center"><img src="assets/logos/mssql.svg" width="34" alt="MS SQL Server"><br>MS SQL Server</td>
+<td align="center"><img src="assets/logos/mongodb.svg" width="34" alt="MongoDB"><br>MongoDB</td>
+<td align="center"><img src="assets/logos/redis.svg" width="34" alt="Redis"><br>Redis</td>
+<td align="center"><img src="assets/logos/rabbitmq.svg" width="34" alt="RabbitMQ"><br>RabbitMQ</td>
 <td align="center"><img src="assets/logos/qdrant.svg" width="34" alt="Qdrant"><br>Qdrant</td>
 <td align="center"><img src="assets/logos/docker.svg" width="34" alt="Docker"><br>Docker</td>
 <td align="center"><img src="assets/logos/nginx.svg" width="34" alt="Nginx"><br>Nginx</td>
-<td align="center"><img src="assets/logos/linux.svg" width="34" alt="Linux"><br>Linux</td>
 </tr>
 </table>
 
@@ -63,12 +66,42 @@
 <td align="center"><img src="assets/logos/gemini.svg" width="34" alt="Gemini"><br>Gemini</td>
 <td align="center"><img src="assets/logos/deepseek.svg" width="34" alt="DeepSeek"><br>DeepSeek</td>
 <td align="center"><img src="assets/logos/qwen.svg" width="34" alt="Qwen"><br>Qwen</td>
-<td align="center"><img src="assets/logos/minimax.svg" width="34" alt="MiniMax"><br>MiniMax</td>
+<td align="center"><img src="assets/logos/minimax.svg" width="34" alt="MiniMax Code"><br>MiniMax Code</td>
 <td align="center"><img src="assets/roocode.svg" width="34" alt="Roo Code"><br>Roo Code</td>
 <td align="center"><img src="assets/logos/ollama.svg" width="34" alt="Ollama"><br>Ollama</td>
 <td align="center"><img src="assets/logos/lmstudio.svg" width="34" alt="LM Studio"><br>LM Studio</td>
+<td align="center"><img src="assets/logos/huggingface.svg" width="34" alt="HuggingFace"><br>HuggingFace</td>
 </tr>
 </table>
+
+**Инструменты и среда**
+
+<table>
+<tr>
+<td align="center"><img src="assets/logos/vscode.svg" width="34" alt="VS Code"><br>VS Code</td>
+<td align="center"><img src="assets/logos/visualstudio.svg" width="34" alt="Visual Studio"><br>Visual Studio</td>
+<td align="center"><img src="assets/logos/materialdesign.svg" width="34" alt="Material Design"><br>Material Design</td>
+<td align="center"><img src="assets/logos/notepadplusplus.svg" width="34" alt="Notepad++"><br>Notepad++</td>
+<td align="center"><img src="assets/logos/obsidian.svg" width="34" alt="Obsidian"><br>Obsidian</td>
+<td align="center"><img src="assets/logos/dbeaver.svg" width="34" alt="DBeaver"><br>DBeaver</td>
+<td align="center"><img src="assets/logos/tortoisegit.svg" width="34" alt="TortoiseGit"><br>TortoiseGit</td>
+<td align="center"><img src="assets/logos/azuredevops.svg" width="34" alt="Azure DevOps"><br>Azure DevOps</td>
+<td align="center"><img src="assets/logos/azure.svg" width="34" alt="Azure"><br>Azure</td>
+<td align="center"><img src="assets/logos/mermaid.svg" width="34" alt="Mermaid"><br>Mermaid</td>
+<td align="center"><img src="assets/logos/plantuml.svg" width="34" alt="PlantUML"><br>PlantUML</td>
+</tr>
+</table>
+
+**Аналитика и продвижение**
+
+<table>
+<tr>
+<td align="center"><img src="assets/logos/searchconsole.svg" width="34" alt="Google Search Console"><br>Google Search Console</td>
+<td align="center"><img src="assets/logos/yandex.svg" width="34" alt="Яндекс Вебмастер"><br>Яндекс Вебмастер</td>
+</tr>
+</table>
+
+Также: ASP.NET · MAUI · MediatR · OBS · pgAdmin · SSMS · MudBlazor · 3X-UI · Wordstat · SumatraPDF
 
 <details>
 <summary>Технологии текстом — доля репозиториев</summary>
@@ -80,26 +113,34 @@
   JavaScript     — 52%
   Python         — 36%
   .NET / C#      — 31%
-  .NET Aspire    — 24%
-  Blazor         — 17%
   TypeScript     — 10%
+  Blazor         — 17%
+  .NET Aspire    — 17%
+  MudBlazor      — 17%
 
 Данные и инфраструктура
-  PostgreSQL     — 38%
-  Nginx          — 29%
-  Linux          — 19%
-  Qdrant         — 17%
-  Docker         — 5%
+  PostgreSQL     — 33%
+  MS SQL Server  — 24%
+  Nginx          — 21%
+  Linux          — 21%
+  Docker         — 19%
+  MongoDB        — 5%
+  Qdrant         — 7%
 
 ИИ и ассистенты
-  Claude Code    — 29%
-  Qwen           — 26%
-  GPT            — 21%
-  Gemini         — 17%
+  Claude Code    — 26%
+  Qwen           — 21%
+  GPT            — 19%
   LM Studio      — 12%
-  Ollama         — 10%
-  DeepSeek       — 7%
-  Roo Code       — 7%
+  DeepSeek       — 10%
+  Gemini         — 7%
+  HuggingFace    — 7%
+  Ollama         — 5%
+  Roo Code       — 2%
+
+Диаграммы и документация
+  Mermaid        — 33%
+  PlantUML       — 19%
 ```
 
 </details>
@@ -124,11 +165,15 @@
 ```
 GitHub: VyacheslavUrlov (IT CTO+AI, технический директор)
 репозиториев: 42 своих (5 открытых, 37 закрытых) + 2 с правом записи по приглашению
-коммитов за 12 месяцев: 1000
+коммитов за 12 месяцев: 1061
 активных дней: 164
 Markdown: 117 МБ в 7 070 файлах, 30 репозиториев
 языки по объёму кода: C# 49.2%, HTML 35.7%, Python 6.0%, TypeScript 4.2%, JavaScript 3.0%, CSS 1.6%
-по месяцам: 2025-12 39 · 2026-01 25 · 2026-02 79 · 2026-03 45 · 2026-04 18 · 2026-05 86 · 2026-06 191 · 2026-07 66 · 2026-08 35 · 2026-09 267 · 2026-10 55 · 2026-11 92
+стек: .NET, C#, ASP.NET, Blazor, .NET Aspire, MAUI, MudBlazor, MediatR, Python, TypeScript, JavaScript, HTML/CSS
+базы: PostgreSQL, MS SQL Server, MongoDB, Qdrant, Redis, RabbitMQ
+инфраструктура: Docker, Nginx, Azure, Azure DevOps
+ИИ в работе: Claude Code, GPT, Gemini, DeepSeek, Qwen, MiniMax Code, Roo Code, Ollama, LM Studio, HuggingFace
+по месяцам: 2025-12 39 · 2026-01 25 · 2026-02 85 · 2026-03 46 · 2026-04 19 · 2026-05 99 · 2026-06 197 · 2026-07 66 · 2026-08 35 · 2026-09 296 · 2026-10 55 · 2026-11 97
 ```
 
 ## Контакты
