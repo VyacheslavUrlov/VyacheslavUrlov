@@ -46,6 +46,7 @@
 <table>
 <tr>
 <td align="center"><img src="assets/logos/postgresql.svg" width="34" alt="PostgreSQL"><br>PostgreSQL</td>
+<td align="center"><img src="assets/logos/mssql.svg" width="34" alt="MS SQL Server"><br>MS SQL Server</td>
 <td align="center"><img src="assets/logos/qdrant.svg" width="34" alt="Qdrant"><br>Qdrant</td>
 <td align="center"><img src="assets/logos/docker.svg" width="34" alt="Docker"><br>Docker</td>
 <td align="center"><img src="assets/logos/nginx.svg" width="34" alt="Nginx"><br>Nginx</td>
