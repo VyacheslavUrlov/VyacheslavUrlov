@@ -37,7 +37,7 @@
 <td align="center"><img src="assets/logos/python.svg" width="34" alt="Python"><br>Python</td>
 <td align="center"><img src="assets/logos/typescript.svg" width="34" alt="TypeScript"><br>TypeScript</td>
 <td align="center"><img src="assets/logos/javascript.svg" width="34" alt="JavaScript"><br>JavaScript</td>
-<td align="center"><img src="assets/logos/css.svg" width="34" alt="CSS"><br>HTML / CSS</td>
+<td align="center"><img src="assets/logos/css.svg" width="34" alt="CSS"><br>HTML / CSS / SCSS</td>
 </tr>
 </table>
 
@@ -170,10 +170,10 @@ _Ищу роль, где нужно внедрить ИИ и построить 
 
 ```
 GitHub: VyacheslavUrlov (IT CTO+AI, технический директор)
-коммитов за 12 месяцев: 971
-активных дней: 173
-репозиториев: 42
-Markdown: 113 МБ в 6 825 файлах, 30 репозиториев
-языки по объёму файлов (без .rtf): Markdown 65.7%, C# 19.5%, HTML 9.6%, Python 2.4%, TypeScript 1.7%, JavaScript 0.7%, CSS 0.5%
-по месяцам: 2025-11 2 · 2025-12 39 · 2026-01 41 · 2026-02 88 · 2026-03 66 · 2026-04 25 · 2026-05 60 · 2026-06 179 · 2026-07 66 · 2026-08 35 · 2026-09 209 · 2026-10 55 · 2026-11 106
+коммитов за 12 месяцев: 1086
+активных дней: 192
+репозиториев: 45
+Markdown: 142 МБ в 7 575 файлах, 33 репозитория
+языки по объёму файлов (без .rtf): Markdown 66.7%, C# 17.6%, HTML 10.1%, Python 2.1%, TypeScript 1.5%, JavaScript 0.8%, SCSS 0.5%
+по месяцам: 2025-11 2 · 2025-12 39 · 2026-01 41 · 2026-02 88 · 2026-03 66 · 2026-04 25 · 2026-05 60 · 2026-06 179 · 2026-07 105 · 2026-08 74 · 2026-09 209 · 2026-10 64 · 2026-11 134
 ```

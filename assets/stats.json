@@ -1,34 +1,37 @@
 {
-  "year_total": 971,
-  "repos": 42,
+  "year_total": 1086,
+  "repos": 45,
   "shared_repos": [
     "TaskBook",
     "edo-foms"
   ],
   "public": 5,
-  "private": 37,
+  "private": 40,
   "stars": 0,
   "languages": {
-    "Markdown": 118434885,
-    "C#": 35122367,
-    "HTML": 17220997,
+    "Markdown": 149372202,
+    "C#": 39485204,
+    "HTML": 22683579,
     "Rich Text Format": 8227332,
-    "Python": 4308279,
-    "TypeScript": 3012234,
-    "JavaScript": 1175358,
-    "CSS": 827813,
+    "Python": 4655481,
+    "TypeScript": 3273792,
+    "JavaScript": 1748842,
+    "SCSS": 1215642,
+    "CSS": 1150363,
     "HCL": 433122,
+    "Less": 203040,
     "Shell": 177229,
-    "PowerShell": 88605,
+    "PowerShell": 97119,
     "Svelte": 55924,
     "Mermaid": 51792,
-    "Dockerfile": 10822,
+    "Dockerfile": 15856,
     "Java": 2876,
-    "Batchfile": 2054
+    "Batchfile": 2054,
+    "Makefile": 469
   },
-  "active_days": 173,
-  "md_bytes": 118434885,
-  "md_files": 6825,
+  "active_days": 192,
+  "md_bytes": 149372202,
+  "md_files": 7575,
   "md_repos": {
     ".docs": {
       "files": 389,
@@ -50,6 +53,14 @@
       "files": 28,
       "bytes": 103554
     },
+    "bath-dream": {
+      "files": 14,
+      "bytes": 48095
+    },
+    "bath-dream-docs": {
+      "files": 29,
+      "bytes": 146557
+    },
     "call-archive": {
       "files": 82,
       "bytes": 8573465
@@ -61,6 +72,10 @@
     "dotnet-starter-kit": {
       "files": 66,
       "bytes": 504918
+    },
+    "hh-resume": {
+      "files": 707,
+      "bytes": 30742619
     },
     "job-search-system": {
       "files": 95,
@@ -144,7 +159,7 @@
     },
     "VyacheslavUrlov": {
       "files": 1,
-      "bytes": 9822
+      "bytes": 9868
     },
     "_UP_AZS": {
       "files": 1,
@@ -160,10 +175,10 @@
     "2026-04": 25,
     "2026-05": 60,
     "2026-06": 179,
-    "2026-07": 66,
-    "2026-08": 35,
+    "2026-07": 105,
+    "2026-08": 74,
     "2026-09": 209,
-    "2026-10": 55,
-    "2026-11": 106
+    "2026-10": 64,
+    "2026-11": 134
   }
 }
