@@ -176,7 +176,7 @@
 
 ## Контакты
 
-[Telegram](https://t.me/viacheslavurlov) | [MAX](https://max.ru/u/f9LHodD0cOK8_-7jk8IVMn1aIzgEQKCwX6XUcly4R22rqIkVDsJItY_WhUY) | [Email](mailto:viacheslavurlov@gmail.com) | [Сайт](https://viacheslavurlov.ru/) | [hh.ru](https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30) | [Upwork](https://www.upwork.com/freelancers/~01a1eab410c7d9a1be) | [LinkedIn](https://www.linkedin.com/in/viacheslavurlov)
+[Telegram](https://t.me/viacheslavurlov) | [MAX](https://max.ru/u/f9LHodD0cOK8_-7jk8IVMn1aIzgEQKCwX6XUcly4R22rqIkVDsJItY_WhUY) | [Email](mailto:viacheslavurlov@gmail.com) | [Сайт портфолио](https://viacheslavurlov.ru/) | [hh.ru](https://hh.ru/resume/eacee936ff10decb7a0039ed1f7664596f4e30) | [Upwork](https://www.upwork.com/freelancers/~01a1eab410c7d9a1be) | [LinkedIn](https://www.linkedin.com/in/viacheslavurlov)
 
 ---
 
