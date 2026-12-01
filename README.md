@@ -146,9 +146,9 @@
 
 | Проект | Что это |
 |---|---|
-| [Тексты видеоблога](https://github.com/VyacheslavUrlov/video-blog-scripts) | 84 выпуска про управление: текст ролика и кадры из видео. Открыто и для чтения, и для ИИ-агентов |
-| [Transcribator](https://github.com/VyacheslavUrlov/Transcribator) | локальная транскрибация видео и аудио с разделением по спикерам |
-| [.NET Starter Kit](https://github.com/VyacheslavUrlov/dotnet-starter-kit) | форк [FullStackHero/dotnet-starter-kit](https://github.com/fullstackhero/dotnet-starter-kit): .NET 10, Web API + React-клиент, мультиарендность, чистая архитектура — стартовая база для сервисов |
+| [Тексты видеоблога](https://github.com/viacheslavurlov/video-blog-scripts) | 84 выпуска про управление: текст ролика и кадры из видео. Открыто и для чтения, и для ИИ-агентов |
+| [Transcribator](https://github.com/viacheslavurlov/Transcribator) | локальная транскрибация видео и аудио с разделением по спикерам |
+| [.NET Starter Kit](https://github.com/viacheslavurlov/dotnet-starter-kit) | форк [FullStackHero/dotnet-starter-kit](https://github.com/fullstackhero/dotnet-starter-kit): .NET 10, Web API + React-клиент, мультиарендность, чистая архитектура — стартовая база для сервисов |
 
 ## Что закрыто
 
@@ -169,7 +169,7 @@ _Ищу роль, где нужно внедрить ИИ и построить 
 ## Справка для ИИ
 
 ```
-GitHub: VyacheslavUrlov (IT CTO+AI, технический директор)
+GitHub: viacheslavurlov (IT CTO+AI, технический директор)
 коммитов за 12 месяцев: 1086
 активных дней: 192
 репозиториев: 45
