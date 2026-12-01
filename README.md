@@ -33,11 +33,13 @@
 <td align="center"><img src="assets/logos/dotnet.svg" width="34" alt=".NET"><br>.NET</td>
 <td align="center"><img src="assets/logos/csharp.svg" width="34" alt="C#"><br>C#</td>
 <td align="center"><img src="assets/logos/blazor.svg" width="34" alt="Blazor"><br>Blazor</td>
-<td align="center"><img src="assets/logos/aspire.svg" width="34" alt=".NET Aspire"><br>.NET Aspire</td>
+<td align="center"><img src="assets/logos/aspire.svg" width="34" alt=".NET Aspire"><br>.NET&nbsp;Aspire</td>
 <td align="center"><img src="assets/logos/python.svg" width="34" alt="Python"><br>Python</td>
+</tr>
+<tr>
 <td align="center"><img src="assets/logos/typescript.svg" width="34" alt="TypeScript"><br>TypeScript</td>
 <td align="center"><img src="assets/logos/javascript.svg" width="34" alt="JavaScript"><br>JavaScript</td>
-<td align="center"><img src="assets/logos/css.svg" width="34" alt="CSS"><br>HTML / CSS / SCSS</td>
+<td align="center"><img src="assets/logos/css.svg" width="34" alt="CSS"><br>HTML&nbsp;/&nbsp;CSS&nbsp;/&nbsp;SCSS</td>
 </tr>
 </table>
 
@@ -46,10 +48,12 @@
 <table>
 <tr>
 <td align="center"><img src="assets/logos/postgresql.svg" width="34" alt="PostgreSQL"><br>PostgreSQL</td>
-<td align="center"><img src="assets/logos/mssql.svg" width="34" alt="MS SQL Server"><br>MS SQL Server</td>
+<td align="center"><img src="assets/logos/mssql.svg" width="34" alt="MS SQL Server"><br>MS&nbsp;SQL&nbsp;Server</td>
 <td align="center"><img src="assets/logos/mongodb.svg" width="34" alt="MongoDB"><br>MongoDB</td>
 <td align="center"><img src="assets/logos/redis-logo.svg" width="34" alt="Redis"><br>Redis</td>
 <td align="center"><img src="assets/logos/rabbitmq-mq.svg" width="34" alt="RabbitMQ"><br>RabbitMQ</td>
+</tr>
+<tr>
 <td align="center"><img src="assets/logos/qdrant.svg" width="34" alt="Qdrant"><br>Qdrant</td>
 <td align="center"><img src="assets/logos/docker.svg" width="34" alt="Docker"><br>Docker</td>
 <td align="center"><img src="assets/logos/nginx.svg" width="34" alt="Nginx"><br>Nginx</td>
@@ -60,15 +64,17 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/logos/claude.svg" width="34" alt="Claude Code"><br>Claude Code</td>
+<td align="center"><img src="assets/logos/claude.svg" width="34" alt="Claude Code"><br>Claude&nbsp;Code</td>
 <td align="center"><img src="assets/openai.svg" width="34" alt="GPT"><br>GPT</td>
 <td align="center"><img src="assets/logos/gemini.svg" width="34" alt="Gemini"><br>Gemini</td>
 <td align="center"><img src="assets/logos/deepseek.svg" width="34" alt="DeepSeek"><br>DeepSeek</td>
 <td align="center"><img src="assets/logos/qwen.svg" width="34" alt="Qwen"><br>Qwen</td>
-<td align="center"><img src="assets/logos/minimax-code.png" width="34" alt="MiniMax Code"><br>MiniMax Code</td>
-<td align="center"><img src="assets/roocode.svg" width="34" alt="Roo Code"><br>Roo Code</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/logos/minimax-code.png" width="34" alt="MiniMax Code"><br>MiniMax&nbsp;Code</td>
+<td align="center"><img src="assets/roocode.svg" width="34" alt="Roo Code"><br>Roo&nbsp;Code</td>
 <td align="center"><img src="assets/logos/ollama.svg" width="34" alt="Ollama"><br>Ollama</td>
-<td align="center"><img src="assets/logos/lmstudio.svg" width="34" alt="LM Studio"><br>LM Studio</td>
+<td align="center"><img src="assets/logos/lmstudio.svg" width="34" alt="LM Studio"><br>LM&nbsp;Studio</td>
 <td align="center"><img src="assets/logos/huggingface.svg" width="34" alt="HuggingFace"><br>HuggingFace</td>
 </tr>
 </table>
@@ -77,18 +83,20 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/logos/vscode.svg" width="34" alt="VS Code"><br>VS Code</td>
-<td align="center"><img src="assets/logos/visualstudio.svg" width="34" alt="Visual Studio"><br>Visual Studio</td>
-<td align="center"><img src="assets/logos/materialdesign.svg" width="34" alt="Material Design"><br>Material Design</td>
+<td align="center"><img src="assets/logos/vscode.svg" width="34" alt="VS Code"><br>VS&nbsp;Code</td>
+<td align="center"><img src="assets/logos/visualstudio.svg" width="34" alt="Visual Studio"><br>Visual&nbsp;Studio</td>
+<td align="center"><img src="assets/logos/materialdesign.svg" width="34" alt="Material Design"><br>Material&nbsp;Design</td>
 <td align="center"><img src="assets/logos/notepadplusplus.svg" width="34" alt="Notepad++"><br>Notepad++</td>
 <td align="center"><img src="assets/logos/dbeaver.svg" width="34" alt="DBeaver"><br>DBeaver</td>
-<td align="center"><img src="assets/logos/tortoisegit.svg" width="34" alt="TortoiseGit"><br>TortoiseGit</td>
-<td align="center"><img src="assets/logos/azuredevops.svg" width="34" alt="Azure DevOps"><br>Azure DevOps</td>
-<td align="center"><img src="assets/logos/azure.svg" width="34" alt="Azure"><br>Azure</td>
 </tr>
 <tr>
+<td align="center"><img src="assets/logos/tortoisegit.svg" width="34" alt="TortoiseGit"><br>TortoiseGit</td>
+<td align="center"><img src="assets/logos/azuredevops.svg" width="34" alt="Azure DevOps"><br>Azure&nbsp;DevOps</td>
+<td align="center"><img src="assets/logos/azure.svg" width="34" alt="Azure"><br>Azure</td>
 <td align="center"><img src="assets/logos/mermaid.svg" width="34" alt="Mermaid"><br>Mermaid</td>
 <td align="center"><img src="assets/logos/plantuml.svg" width="34" alt="PlantUML"><br>PlantUML</td>
+</tr>
+<tr>
 <td align="center"><img src="assets/logos/figma.svg" width="34" alt="Figma"><br>Figma</td>
 <td align="center"><img src="assets/logos/markdown.svg" width="34" alt="Markdown"><br>Markdown</td>
 <td align="center"><img src="assets/logos/obsidian.svg" width="34" alt="Obsidian"><br>Obsidian</td>
