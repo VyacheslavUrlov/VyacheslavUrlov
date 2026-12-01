@@ -14,15 +14,12 @@ assets/stats.svg
 assets/streak.svg
 assets/vectorno.png
 
-# отклонённые заготовки логотипов (не настоящие иконки — в README не идут)
+# неиспользуемые заготовки логотипов (в README не идут)
 assets/logos/3xui.svg
 assets/logos/aspnet.svg
 assets/logos/maui.svg
-assets/logos/mediatr.svg
 assets/logos/minimax.svg
-assets/logos/mudblazor.svg
 assets/logos/obs.svg
-assets/logos/pgadmin2.svg
 assets/logos/searchconsole.svg
 assets/logos/sumatrapdf.svg
 assets/logos/wordstat.svg
