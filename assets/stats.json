@@ -1,5 +1,5 @@
 {
-  "year_total": 1086,
+  "year_total": 1097,
   "repos": 45,
   "shared_repos": [
     "TaskBook",
@@ -9,18 +9,18 @@
   "private": 40,
   "stars": 0,
   "languages": {
-    "Markdown": 149372202,
+    "Markdown": 149372330,
     "C#": 39485204,
     "HTML": 22683579,
     "Rich Text Format": 8227332,
-    "Python": 4655481,
+    "Python": 4653379,
     "TypeScript": 3273792,
-    "JavaScript": 1748842,
+    "JavaScript": 1747130,
     "SCSS": 1215642,
     "CSS": 1150363,
     "HCL": 433122,
     "Less": 203040,
-    "Shell": 177229,
+    "Shell": 176249,
     "PowerShell": 97119,
     "Svelte": 55924,
     "Mermaid": 51792,
@@ -29,8 +29,8 @@
     "Batchfile": 2054,
     "Makefile": 469
   },
-  "active_days": 192,
-  "md_bytes": 149372202,
+  "active_days": 193,
+  "md_bytes": 149372330,
   "md_files": 7575,
   "md_repos": {
     ".docs": {
@@ -149,6 +149,10 @@
       "files": 28,
       "bytes": 419274
     },
+    "viacheslavurlov": {
+      "files": 1,
+      "bytes": 9996
+    },
     "video-blog-pipeline": {
       "files": 4338,
       "bytes": 16184978
@@ -156,10 +160,6 @@
     "video-blog-scripts": {
       "files": 85,
       "bytes": 312207
-    },
-    "VyacheslavUrlov": {
-      "files": 1,
-      "bytes": 9868
     },
     "_UP_AZS": {
       "files": 1,
@@ -178,7 +178,8 @@
     "2026-07": 105,
     "2026-08": 74,
     "2026-09": 209,
-    "2026-10": 64,
-    "2026-11": 134
+    "2026-10": 65,
+    "2026-11": 141,
+    "2026-12": 3
   }
 }
